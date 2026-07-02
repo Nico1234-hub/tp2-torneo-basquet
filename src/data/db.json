@@ -1,0 +1,54 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "123",
+      "rol": "admin"
+    },
+    {
+      "id": 2,
+      "username": "jugador",
+      "password": "123",
+      "rol": "comun"
+    }
+  ],
+  "equipos": [
+    {
+      "id": 1,
+      "nombre": "Los Toros",
+      "capitan": "Emo",
+      "estado": "Al día"
+    },
+    {
+      "id": 2,
+      "nombre": "El Rejunte",
+      "capitan": "Tito",
+      "estado": "Debe seña"
+    },
+    {
+      "id": 3,
+      "nombre": "Leyendas",
+      "capitan": "Pulpo",
+      "estado": "Al día"
+    }
+  ],
+  "partidos": [
+    {
+      "id": 1,
+      "equipoLocal": "Los Toros",
+      "equipoVisitante": "El Rejunte",
+      "fecha": "2026-07-05",
+      "hora": "20:00",
+      "resultado": "Pendiente"
+    },
+    {
+      "id": 2,
+      "equipoLocal": "Leyendas",
+      "equipoVisitante": "Los Toros",
+      "fecha": "2026-07-12",
+      "hora": "21:00",
+      "resultado": "Pendiente"
+    }
+  ]
+}
